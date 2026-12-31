@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>Talita&#039;s Town</title>
+      <link>https://talita.town</link>
+      <description>Last 10 notes on Talita&#039;s Town</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>About this town</title>
+    <link>https://talita.town/about</link>
+    <guid>https://talita.town/about</guid>
+    <description><![CDATA[ How to use talita.town ]]></description>
+    <pubDate>Wed, 30 Dec 2026 22:10:59 GMT</pubDate>
+  </item><item>
+    <title>Talita&#039;s Town</title>
+    <link>https://talita.town/</link>
+    <guid>https://talita.town/</guid>
+    <description><![CDATA[ Talita Maslanko's digital town ]]></description>
+    <pubDate>Wed, 30 Dec 2026 19:23:58 GMT</pubDate>
+  </item><item>
+    <title>The Press</title>
+    <link>https://talita.town/journal/</link>
+    <guid>https://talita.town/journal/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Sun, 11 Oct 2026 21:38:12 GMT</pubDate>
+  </item><item>
+    <title>Tags</title>
+    <link>https://talita.town/tags/</link>
+    <guid>https://talita.town/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Thu, 31 Dec 2026 20:08:26 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
